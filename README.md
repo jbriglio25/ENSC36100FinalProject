@@ -38,6 +38,8 @@ The notebooks can be completed in any order, but the Composite notebook must be 
 ### Required Python Packages
 import os
 
+import functools
+
 import xarray as xr
 
 import pandas as pd
