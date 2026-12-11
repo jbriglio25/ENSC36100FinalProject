@@ -7,14 +7,19 @@ The purpose of this project is to create a composite map of ideal locations for 
 ### Necessary Data
 Soil pH Data: https://www.sciencebase.gov/catalog/item/5c1296b5e4b034bf6a85ea18
     Download the STATSGO2_pH.zip and extract it to the proper folder.
+
 Land Use Cover Data: https://www.mrlc.gov/data
     Download the 2025 Land Use (CONUS) data.
+
 Temperature Data: https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators-timeseries?tab=download
     Download the "2m temperature 24 hour mean" data for the continental United States for every day of 2025 (1/1/25 - 12/31-25) as NetCDF files.
+
 Precipitation Data: https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators-timeseries?tab=download
     Download the "Precipitation flux" data for the continental United States for every day of 2025 (1/1/25 - 12/31-25) as NetCDF files.
+
 Mine Data: https://mrdata.usgs.gov/mrds/
     Download the mrds-csv.zip file and extract to the proper folder.
+
 Geochemical Composition Data: https://www.sciencebase.gov/catalog/item/623a26e4d34e915b67cdf5f4
     Download the Geology_H3Grid_CONUS.zip and extract to the proper folder.
 
