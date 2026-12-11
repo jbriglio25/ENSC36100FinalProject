@@ -15,18 +15,22 @@ Precipitation Data: https://cds.climate.copernicus.eu/datasets/sis-agrometeorolo
 
 Mine Data: https://mrdata.usgs.gov/mrds/ -- Download the mrds-csv.zip file and extract to the proper folder.
 
-Geochemical Composition Data: https://www.sciencebase.gov/catalog/item/623a26e4d34e915b67cdf5f4 -- Download the Geology_H3Grid_CONUS.zip and extract to the proper folder.
+Geochemical Composition Data: https://www.sciencebase.gov/catalog/item/623a26e4d34e915b67cdf5f4 -- Download the Geology_H3Grid_CONUS.zip and extract to the proper folder. Also download the CMMI_Classification.csv.
+
+US Boundary: https://www.census.gov/geographies/mapping-files/time-series/geo/carto-boundary-file.html -- Download the cb_2018_us_nation_20m.zip and extract to the proper folder.
 
 ### Notebooks
-soilph: This notebook will use rasterio to analyze the soil pH data.
+soil_ph.ipynb: This notebook will use rasterio to analyze the soil pH data.
 
-land use: This notebook will use rasterio to analyze the land cover data.
+land_use: This notebook will use rasterio to analyze the land cover data.
 
-temps and precips: This notebook will use a pcolormesh to analyze both the temperature and precipitation data.
+temperature_precipitation.ipynb: This notebook will use a pcolormesh to analyze both the temperature and precipitation data.
 
-mines: This notebook will analyze the mine location csv and add a buffer range.
+mine_waste: This notebook will analyze the mine location csv and add a buffer range.
 
-geochem: This notebook will plot the locations of different rock types and identify our rock of interest (basalt).
+geo_chem: This notebook will plot the locations of different rock types and identify our rock of interest (basalt).
+
+composite_map: This notebook will compile the exported boolean shapefiles from the previous notebooks.
 
 ### Order
 The notebooks can be completed in any order, but the Composite notebook must be completed last.
@@ -57,6 +61,8 @@ from rasterio.plot import show
 from rasterio.plot import plotting_extent
 
 from rasterio.features import shapes
+
+from rasterio.transform import from_bounds
 
 from matplotlib.colors import ListedColormap, BoundaryNorm
 
